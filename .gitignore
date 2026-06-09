@@ -1,0 +1,60 @@
+# ─── Dependencies ────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ─── Next.js Build Outputs ───────────────────────────────────
+.next/
+out/
+build/
+
+# ─── Build Artifacts ─────────────────────────────────────────
+*.tsbuildinfo
+tsc_output.txt
+next-env.d.ts
+
+# ─── Environment Variables ───────────────────────────────────
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# ─── IDE & Editor Files ──────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.code-snippets
+.idea/
+*.swp
+*.swo
+*~
+.~lock.*
+
+# ─── OS Files ────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ─── Logs & Debug Files ──────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# ─── Testing & Coverage ──────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Demo / Media Artifacts (generated, not source) ─────────
+assets/demo_recording.gif
+assets/demo_recording.webm
+scripts/capture-demo.mjs
+
+# ─── Miscellaneous ───────────────────────────────────────────
+*.pem
+*.tgz
+.eslintcache
